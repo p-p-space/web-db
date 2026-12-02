@@ -1,0 +1,7 @@
+[mysqld]
+# Disable deprecated skip-host-cache (use host_cache_size=0 instead)
+skip-host-cache=FALSE
+host_cache_size=0
+
+# Security - ensure pid file directory has proper permissions
+pid-file=/var/run/mysqld/mysqld.pid
